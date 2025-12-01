@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="GitHubSearch.Api/GitHubSearch.Api.csproj" />
+    <Project Path="GitHubSearch.Application/GitHubSearch.Application.csproj" />
+    <Project Path="GitHubSearch.Domain/GitHubSearch.Domain.csproj" />
+    <Project Path="GitHubSearch.Infrastructure/GitHubSearch.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="GitHubSearch.Tests/GitHubSearch.Tests.csproj" />
+  </Folder>
+</Solution>
